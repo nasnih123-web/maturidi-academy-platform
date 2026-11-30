@@ -223,7 +223,7 @@ jobs:
       # نیاز دارد، ولی هیچ setup-javaای در workflow نبود — روی
       # runnerای بدون JDK پیش‌فرض، گام validate می‌مرد.
       - name: Set up JDK for AAB validation
-        uses: actions/setup-java@v4
+        uses: actions/setup-java@v6
         with:
           distribution: temurin
           java-version: "17"
